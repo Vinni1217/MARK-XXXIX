@@ -1,0 +1,9 @@
+PyQt6
+PyQt6-WebEngine
+python-dotenv
+google-generativeai
+requests
+openai-whisper
+sounddevice
+numpy
+pyttsx3
